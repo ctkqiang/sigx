@@ -56,13 +56,58 @@ sigx alerts --since 24h
 gem install sigx
 ```
 
-`sqlite3` 是原生扩展，安装时会本机编译；Termux 上需要先装好 `clang` 与 `make`
-（见下一节）。
+> 注意：**目前还没有发布到 RubyGems**，所以现在执行 `gem install sigx` 会报
+> `could not find gem sigx`。发布前请使用上面的本地 `.gem` 安装方式；发布后
+> 该命令才会生效。
+
+### 在 Termux 上本地安装 gem
+
+```sh
+pkg install -y ruby clang make libsqlite
+git clone https://github.com/ctkqiang/sigx.git
+cd sigx
+gem build sigx.gemspec
+gem install ./sigx-0.1.0.gem
+sigx version
+```
+
+`sqlite3` 是原生扩展，安装时会本机编译，所以 Termux 上必须先装好 `clang` 与
+`make`（见下一节）。
 
 > 如果以前装过又卸载过 `sigx`，系统里可能残留一个找不到 gem 的启动器，执行
 > `sigx` 会报 `can't find gem sigx ... (Gem::GemNotFoundException)`。
 > 重新执行 `make gem-install`（或 `gem install ./sigx-0.1.0.gem`）覆盖安装即可；
 > 必要时先 `gem uninstall sigx` 再重装。
+
+### 发布到 RubyGems（让 `gem install sigx` 可用）
+
+`gem install sigx` 读取的是 rubygems.org 上的公开 gem；只有执行过 `gem push`
+之后才能这样安装。需要一个 RubyGems 账号并开启 MFA：
+<https://rubygems.org/sign_up>。`sigx` 这个名字目前还没有被占用。
+
+方式一：本机发布
+
+```sh
+gem signin
+make gem-release        # 构建 pkg/sigx-0.1.0.gem 并 gem push
+```
+
+方式二：打标签，由 GitHub Actions 发布
+
+1. 在 <https://rubygems.org/profile/api_keys> 生成 API key（勾选 `push_rubygem`）；
+2. 仓库 Settings → Secrets and variables → Actions，新增 `RUBYGEMS_API_KEY`；
+3. 推送标签：
+
+```sh
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+`.github/workflows/release.yml` 会运行测试、构建并推送 gem。发布完成后约一分钟：
+
+```sh
+gem install sigx
+```
 
 ## 从源码安装（Termux）
 
@@ -313,6 +358,7 @@ lib/sigx/analyzers/anomaly_engine.rb  异常启发式
 lib/sigx/exporters/exporter.rb        json / geojson / csv
 spec/fixtures/                        离线模拟数据
 test/                                 minitest 测试（离线、基于 fixture）
+.github/workflows/release.yml         推送 v* 标签时自动发布 gem
 ```
 
 数据默认存放在 `~/.local/share/sigx/sigx.db`，可用 `SIGX_DATA_DIR`、

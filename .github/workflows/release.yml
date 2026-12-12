@@ -1,0 +1,30 @@
+name: release
+
+# 推送 v* 标签时自动构建并发布到 RubyGems。
+# 需要先在仓库 Settings → Secrets and variables → Actions 添加
+# RUBYGEMS_API_KEY（在 https://rubygems.org/profile/api_keys 生成）。
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      - name: 运行测试
+        run: bundle exec rake test
+
+      - name: 构建并推送 gem
+        env:
+          GEM_HOST_API_KEY: ${{ secrets.RUBYGEMS_API_KEY }}
+        run: |
+          gem build sigx.gemspec
+          gem push sigx-*.gem
