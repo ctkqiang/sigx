@@ -1,0 +1,14 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+$LOAD_PATH.unshift(File.expand_path("../lib", __dir__))
+require "sigx"
+
+begin
+  Sigx::CLI.start(ARGV)
+rescue Sigx::Error => e
+  warn Sigx::UI.pastel.red("错误：#{e.message}")
+  exit 1
+rescue Interrupt
+  exit 130
+end

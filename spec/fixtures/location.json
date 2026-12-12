@@ -1,0 +1,10 @@
+{
+  "location": {
+    "latitude": 31.230416,
+    "longitude": 121.473701,
+    "accuracy": 8.5,
+    "altitude": 12.0,
+    "provider": "gps",
+    "time": 1765000000
+  }
+}

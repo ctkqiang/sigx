@@ -1,0 +1,89 @@
+{
+  "lan": {
+    "hosts": [
+      {
+        "ip": "192.168.43.1",
+        "port": 80,
+        "state": "open",
+        "service": "http",
+        "banner": "HTTP/1.1 200 OK\r\nServer: lighttpd/1.4.55\r\nContent-Type: text/html\r\n",
+        "observed_at": "2026-01-04T09:12:44Z"
+      },
+      {
+        "ip": "192.168.43.1",
+        "port": 443,
+        "state": "open",
+        "service": "https",
+        "banner": null,
+        "observed_at": "2026-01-04T09:12:44Z"
+      },
+      {
+        "ip": "192.168.43.12",
+        "port": 22,
+        "state": "open",
+        "service": "ssh",
+        "banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.8",
+        "observed_at": "2026-01-04T09:12:45Z"
+      },
+      {
+        "ip": "192.168.43.12",
+        "port": 8080,
+        "state": "open",
+        "service": "http-proxy",
+        "banner": "HTTP/1.1 404 Not Found\r\nServer: Apache/2.4.58\r\n",
+        "observed_at": "2026-01-04T09:12:45Z"
+      },
+      {
+        "ip": "192.168.43.30",
+        "port": 445,
+        "state": "open",
+        "service": "smb",
+        "banner": null,
+        "observed_at": "2026-01-04T09:12:46Z"
+      },
+      {
+        "ip": "192.168.43.55",
+        "port": 5555,
+        "state": "filtered",
+        "service": null,
+        "banner": null,
+        "observed_at": "2026-01-04T09:12:47Z"
+      },
+      {
+        "ip": "192.168.43.99",
+        "port": 22,
+        "state": "closed",
+        "service": "ssh",
+        "banner": null,
+        "error": "Errno::ECONNREFUSED: Connection refused",
+        "observed_at": "2026-01-04T09:12:47Z"
+      }
+    ]
+  },
+  "egress": [
+    {
+      "name": "DNS 检测",
+      "ok": true,
+      "severity": "info",
+      "detail": "connectivitycheck.gstatic.com → 142.250.196.174"
+    },
+    {
+      "name": "强制门户",
+      "ok": false,
+      "severity": "high",
+      "detail": "generate_204 返回 HTTP 302（Hotel WiFi Login）— 强制门户或流量拦截"
+    },
+    {
+      "name": "明文出口",
+      "ok": true,
+      "severity": "info",
+      "detail": "明文 HTTP 出口正常"
+    },
+    {
+      "name": "网关",
+      "ok": false,
+      "severity": "low",
+      "detail": "网关 192.168.43.1 暴露了 80/http、443/https"
+    }
+  ]
+}

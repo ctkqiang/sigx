@@ -1,0 +1,94 @@
+{
+  "wifi": [
+    {
+      "BSSID": "9c:b6:d0:4a:10:21",
+      "SSID": "HKT-HomeMesh",
+      "capabilities": "[WPA2-PSK-CCMP+TKIP][ESS][WPS]",
+      "frequency": 5180,
+      "level": -49,
+      "channelWidth": 2,
+      "timestamp": 1765000000000
+    },
+    {
+      "BSSID": "9c:b6:d0:4a:10:22",
+      "SSID": "HKT-HomeMesh",
+      "capabilities": "[WPA2-PSK-CCMP+TKIP][ESS][WPS]",
+      "frequency": 2437,
+      "level": -63,
+      "channelWidth": 0,
+      "timestamp": 1765000000100
+    },
+    {
+      "BSSID": "f0:9f:c2:11:88:04",
+      "SSID": "HKT-HomeMesh",
+      "capabilities": "[RSN-SAE-CCMP][ESS]",
+      "frequency": 5745,
+      "level": -57,
+      "channelWidth": 3,
+      "timestamp": 1765000000200
+    },
+    {
+      "BSSID": "e4:5f:01:7d:22:ab",
+      "SSID": "pi-hole-guest",
+      "capabilities": "[WPA2-PSK-CCMP][ESS]",
+      "frequency": 2462,
+      "level": -71,
+      "channelWidth": 0,
+      "timestamp": 1765000000300
+    },
+    {
+      "BSSID": "50:c7:bf:31:c4:9e",
+      "SSID": "TP-Link_8C21",
+      "capabilities": "[WPA2-PSK-CCMP][WPS][ESS]",
+      "frequency": 2412,
+      "level": -78,
+      "channelWidth": 0,
+      "timestamp": 1765000000400
+    },
+    {
+      "BSSID": "00:1e:58:99:04:77",
+      "SSID": "CoffeeShop",
+      "capabilities": "[WPA2-PSK-CCMP][ESS]",
+      "frequency": 2437,
+      "level": -66,
+      "channelWidth": 0,
+      "timestamp": 1765000000500
+    },
+    {
+      "BSSID": "2a:3b:4c:5d:6e:7f",
+      "SSID": "CoffeeShop",
+      "capabilities": "[ESS]",
+      "frequency": 2437,
+      "level": -41,
+      "channelWidth": 0,
+      "timestamp": 1765000000600
+    },
+    {
+      "BSSID": "ac:bc:32:71:f0:15",
+      "SSID": "iPhone hotspot",
+      "capabilities": "[WPA2-PSK-CCMP][ESS]",
+      "frequency": 5220,
+      "level": -54,
+      "channelWidth": 1,
+      "timestamp": 1765000000700
+    },
+    {
+      "BSSID": "b8:27:eb:63:12:d4",
+      "SSID": "kali-pwnbox",
+      "capabilities": "[ESS]",
+      "frequency": 2412,
+      "level": -35,
+      "channelWidth": 0,
+      "timestamp": 1765000000800
+    },
+    {
+      "BSSID": "00:25:86:aa:41:90",
+      "SSID": "STARLINK-5G",
+      "capabilities": "[WPA3-SAE-CCMP][ESS]",
+      "frequency": 5500,
+      "level": -69,
+      "channelWidth": 2,
+      "timestamp": 1765000000900
+    }
+  ]
+}

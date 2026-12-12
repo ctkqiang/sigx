@@ -1,0 +1,11 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "bundler/setup"
+require "sigx"
+
+# 可以在这里加入 fixture 或初始化代码，方便调试；
+# 也可以换成其它交互式控制台。
+
+require "irb"
+IRB.start(__FILE__)

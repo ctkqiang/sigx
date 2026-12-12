@@ -1,0 +1,80 @@
+{
+  "cells": [
+    {
+      "identity": "China Mobile",
+      "type": "NR",
+      "mcc": "460",
+      "mnc": "00",
+      "cid": "68719476736",
+      "tac": "12841",
+      "lac": "12841",
+      "signalStrength": -72,
+      "rsrp": -92,
+      "rsrq": -11,
+      "rssnr": 18,
+      "asu": 63,
+      "registered": true,
+      "serving": true,
+      "timestamp": 1765000000000
+    },
+    {
+      "identity": "China Mobile",
+      "type": "LTE",
+      "mcc": "460",
+      "mnc": "00",
+      "cid": "29491234",
+      "tac": "12841",
+      "lac": "12841",
+      "signalStrength": -85,
+      "rsrp": -104,
+      "rsrq": -13,
+      "rssnr": 9,
+      "asu": 42,
+      "registered": false,
+      "serving": false,
+      "timestamp": 1765000000100
+    },
+    {
+      "identity": "China Mobile",
+      "type": "LTE",
+      "mcc": "460",
+      "mnc": "00",
+      "cid": "29491235",
+      "tac": "12842",
+      "lac": "12842",
+      "signalStrength": -93,
+      "rsrp": -111,
+      "rsrq": -15,
+      "rssnr": 4,
+      "asu": 31,
+      "registered": false,
+      "serving": false,
+      "timestamp": 1765000000200
+    },
+    {
+      "identity": "China Unicom",
+      "type": "WCDMA",
+      "mcc": "460",
+      "mnc": "01",
+      "cid": "77123",
+      "lac": "41221",
+      "signalStrength": -79,
+      "asu": 18,
+      "registered": false,
+      "serving": false,
+      "timestamp": 1765000000300
+    },
+    {
+      "type": "GSM",
+      "mcc": "460",
+      "mnc": "07",
+      "cid": "51234",
+      "lac": "30981",
+      "signalStrength": -71,
+      "asu": 12,
+      "registered": false,
+      "serving": false,
+      "timestamp": 1765000000400
+    }
+  ]
+}

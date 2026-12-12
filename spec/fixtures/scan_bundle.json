@@ -1,0 +1,157 @@
+{
+  "wifi": [
+    {
+      "BSSID": "9c:b6:d0:4a:10:21",
+      "SSID": "HKT-HomeMesh",
+      "capabilities": "[WPA2-PSK-CCMP+TKIP][ESS][WPS]",
+      "frequency": 5180,
+      "level": -49,
+      "channelWidth": 2
+    },
+    {
+      "BSSID": "9c:b6:d0:4a:10:22",
+      "SSID": "HKT-HomeMesh",
+      "capabilities": "[WPA2-PSK-CCMP+TKIP][ESS][WPS]",
+      "frequency": 2437,
+      "level": -63,
+      "channelWidth": 0
+    },
+    {
+      "BSSID": "e4:5f:01:7d:22:ab",
+      "SSID": "pi-hole-guest",
+      "capabilities": "[WPA2-PSK-CCMP][ESS]",
+      "frequency": 2462,
+      "level": -71,
+      "channelWidth": 0
+    },
+    {
+      "BSSID": "00:1e:58:99:04:77",
+      "SSID": "CoffeeShop",
+      "capabilities": "[WPA2-PSK-CCMP][ESS]",
+      "frequency": 2437,
+      "level": -66,
+      "channelWidth": 0
+    },
+    {
+      "BSSID": "2a:3b:4c:5d:6e:7f",
+      "SSID": "CoffeeShop",
+      "capabilities": "[ESS]",
+      "frequency": 2437,
+      "level": -41,
+      "channelWidth": 0
+    },
+    {
+      "BSSID": "b8:27:eb:63:12:d4",
+      "SSID": "kali-pwnbox",
+      "capabilities": "[ESS]",
+      "frequency": 2412,
+      "level": -35,
+      "channelWidth": 0
+    }
+  ],
+  "cells": [
+    {
+      "identity": "China Mobile",
+      "type": "NR",
+      "mcc": "460",
+      "mnc": "00",
+      "cid": "68719476736",
+      "tac": "12841",
+      "signalStrength": -72,
+      "rsrp": -92,
+      "rsrq": -11,
+      "registered": true,
+      "serving": true
+    },
+    {
+      "identity": "China Mobile",
+      "type": "LTE",
+      "mcc": "460",
+      "mnc": "00",
+      "cid": "29491234",
+      "tac": "12841",
+      "signalStrength": -85,
+      "rsrp": -104,
+      "registered": false,
+      "serving": false
+    },
+    {
+      "type": "GSM",
+      "mcc": "460",
+      "mnc": "07",
+      "cid": "51234",
+      "lac": "30981",
+      "signalStrength": -71,
+      "registered": false,
+      "serving": false
+    }
+  ],
+  "connection": {
+    "ssid": "CoffeeShop",
+    "bssid": "00:1e:58:99:04:77",
+    "ip": "192.168.43.77",
+    "gateway": "192.168.43.1",
+    "frequency": 2437,
+    "link_speed": 72,
+    "signal": -66,
+    "supplicant_state": "COMPLETED"
+  },
+  "location": {
+    "latitude": 31.230416,
+    "longitude": 121.473701,
+    "accuracy": 8.5,
+    "provider": "gps",
+    "time": 1765000000
+  },
+  "lan": {
+    "hosts": [
+      {
+        "ip": "192.168.43.1",
+        "port": 80,
+        "state": "open",
+        "service": "http",
+        "banner": "HTTP/1.1 200 OK\r\nServer: lighttpd/1.4.55\r\n"
+      },
+      {
+        "ip": "192.168.43.12",
+        "port": 22,
+        "state": "open",
+        "service": "ssh",
+        "banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.8"
+      },
+      {
+        "ip": "192.168.43.30",
+        "port": 445,
+        "state": "open",
+        "service": "smb",
+        "banner": null
+      }
+    ]
+  },
+  "egress": [
+    {
+      "name": "DNS 检测",
+      "ok": true,
+      "severity": "info",
+      "detail": "connectivitycheck.gstatic.com → 142.250.196.174"
+    },
+    {
+      "name": "强制门户",
+      "ok": false,
+      "severity": "high",
+      "detail": "generate_204 返回 HTTP 302（Hotel WiFi Login）— 强制门户或流量拦截"
+    },
+    {
+      "name": "明文出口",
+      "ok": true,
+      "severity": "info",
+      "detail": "明文 HTTP 出口正常"
+    },
+    {
+      "name": "网关",
+      "ok": false,
+      "severity": "low",
+      "detail": "网关 192.168.43.1 暴露了 80/http、443/https"
+    }
+  ]
+}
